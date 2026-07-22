@@ -1,0 +1,43 @@
+/* Created With Love By Amin :) */
+
+.sidebar{
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  top: 56px;
+  width: 72px;
+  background-color: var(--sidebar-bg);
+  z-index: 200;
+  padding-top: 5px;
+  overflow: hidden;
+  transform: translateX(0);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+body.sidebar-hidden .sidebar{
+  transform: translateX(-100%);
+}
+
+.sidebar-link{
+  height: 74px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  cursor: default;
+}
+.sidebar-link:hover{
+  background-color: var(--sidebar-hover);
+}
+
+.sidebar-link img{
+  height: 24px;
+  margin-bottom: 6px;
+  filter: var(--icon-filter);
+}
+
+.sidebar-link div{
+  font-family: Roboto,Arial;
+  font-size: 10px;
+  color: var(--text-primary);
+}
